@@ -1,0 +1,113 @@
+@use "./fonts.scss";
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+  }
+  
+  
+  
+  
+  body{
+    background: #f7d8d1;
+  }
+  
+  .nav__box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+    &_input{
+        padding: 12px;
+        width: 250px;
+        border: none;
+        border-radius: 10px;
+      }
+      &_btn{
+        font-family: 'Roboto';
+        font-weight: 400;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 10px;
+        background: crimson;
+        color: white;
+        cursor: pointer;
+      }
+  }
+
+  .logo{
+    font-family: 'Roboto';
+    font-weight: 500;
+    font-size: 40px;
+    color: red;
+  }
+  
+  
+  
+  .select__box{
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+   
+
+    
+    &_nav{
+        background: #f5b7b1;
+        padding: 15px;
+        border-radius: 12px;
+        text-align: center;
+        cursor: pointer;
+        color: white;
+        border: 1px solid rgba(255,255,255,0.2);
+
+        backdrop-filter: blur(12px);
+        box-shadow:
+          0 4px 30px rgba(0,0,0,0.1),
+          inset 0 0 10px rgba(255,255,255,0.2);
+    
+        outline: none;
+      }
+      
+  }
+  
+
+  
+  .option{
+    padding: 12px;
+    cursor: pointer;
+  }
+  .option:hover{
+    background: #eee;
+  }
+  
+  
+  
+ 
+  .players{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+
+    &__box{
+        padding: 30px;
+        border-radius: 12px ;
+        border: 1px solid rgba(255,255,255,0.2);
+        backdrop-filter: blur(12px);
+        box-shadow:
+          0 4px 30px rgba(0,0,0,0.1),
+          inset 0 0 10px rgba(255,255,255,0.2);
+          font-family: 'Roboto';
+          font-weight: 400;
+
+    }
+   
+    
+  }
